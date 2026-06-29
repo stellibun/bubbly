@@ -1,0 +1,1 @@
+This will be an open source project that I may work on time to time to make a chatting app
